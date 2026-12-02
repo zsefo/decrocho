@@ -376,6 +376,9 @@ figure, blockquote { margin: 0; }
 .hero-copy { display: grid; gap: 22px; min-width: 0; }
 .hero h1 { font-size: clamp(2.5rem, 1.5rem + 3.6vw, 4.1rem); }
 .hero h1 .line { display: block; }
+/* Étiquette du héros dans le h1 (01/12/2026) : même aspect que l'ancienne étiquette au-dessus du titre */
+.hero h1 .eyebrow { display: flex; line-height: 1.4; margin-bottom: 22px; text-wrap: wrap; }
+.sans-coupure { white-space: nowrap; }
 .hero-points { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 6px; list-style: none; }
 .hero-points li { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: var(--t-s); color: var(--muted); }
 .hero-points svg { width: 20px; height: 20px; color: var(--calme); flex: none; }
@@ -1235,3 +1238,16 @@ details.q[open] .r { animation: deplie .35s cubic-bezier(.2, .8, .3, 1); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Page Aix-en-Provence (01/12/2026) */
+.faits { display: grid; grid-template-columns: minmax(130px, max-content) minmax(0, 1fr); margin: 0; border-top: 2px solid var(--line); max-width: 68ch; }
+.faits dt, .faits dd { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.faits dt { font-family: var(--f-mono); font-size: .78rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); padding-right: 18px; padding-top: 15px; }
+.faits dd { color: var(--text); }
+@media (max-width: 560px) {
+  .faits { grid-template-columns: minmax(0, 1fr); }
+  .faits dt { border-bottom: 0; padding-bottom: 0; }
+}
+.communes { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.communes li { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-weight: 600; }
+.inclus--colonne { grid-template-columns: minmax(0, 1fr); max-width: 68ch; }

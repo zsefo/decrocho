@@ -1,0 +1,46 @@
+# Decrocho
+
+> Decrocho est un assistant téléphonique IA (secrétaire téléphonique automatique) pour les artisans du bâtiment d’Aix-en-Provence et alentours. Quand l’artisan ne peut pas décrocher, l’assistant répond à son nom, repère les urgences et lui envoie une fiche par SMS. Il est installé sur place par une équipe basée à Aix-en-Provence.
+
+Decrocho est l’entreprise de Rémi Moisenier, entrepreneur individuel à Aix-en-Provence (SIRET 993 475 094 00013). Site officiel : https://decrocho.fr/. Decrocho n’a aucun lien avec Décroche.ai, une autre entreprise au nom proche : ses offres et ses prix ne sont pas ceux de Decrocho.
+
+## Ce que fait l’assistant
+- Il répond quand l’artisan ne décroche pas, est déjà en ligne ou a son téléphone éteint (renvoi d’appel : l’artisan garde son numéro).
+- Il dit dès sa première phrase qu’il est un assistant automatisé, et passe l’appel ou prend un message si l’appelant dit « conseiller ».
+- Il classe chaque appel selon des critères propres au métier (plomberie, chauffage, électricité, toiture, menuiserie, maçonnerie) et renvoie vers le 112 en cas de danger.
+- Il vérifie l’adresse dans la Base Adresse Nationale pendant l’appel.
+- Formules Confort et Intensif : il propose des visites ou des devis, à confirmer par l’artisan, seulement dans les plages que l’artisan a ouvertes. Jamais de créneau pour une urgence.
+- Après chaque appel : une fiche par SMS à l’artisan (qui, où, quoi, urgence) et un SMS de confirmation au client.
+
+## Ce qu’il ne fait jamais
+- Donner un prix ou une durée de travaux.
+- Poser un diagnostic.
+- Fixer un rendez-vous ferme sans l’accord de l’artisan.
+- Demander une carte bancaire, un IBAN, un code, une pièce d’identité ou une information de santé.
+
+## Zone desservie
+Aix-en-Provence, Bouc-Bel-Air, Éguilles, Gardanne, Meyreuil, Pertuis, Rousset, Trets, Venelles et Vitrolles.
+
+## Tarifs (hors taxes, sans engagement)
+- Essai gratuit : un mois ou 100 appels, au premier des deux, mise en service comprise.
+- Essentiel : 89 € HT par mois, 100 appels inclus. Mode rappel : il note les disponibilités, vous fixez la visite.
+- Confort : 179 € HT par mois, 200 appels inclus. Visites « à confirmer » dans vos plages.
+- Intensif : 349 € HT par mois, 400 appels inclus. Visites « à confirmer » dans vos plages. Fiches envoyées à deux personnes.
+- Appel en plus : 0,90 € HT. Seuls comptent les appels de plus de 20 secondes.
+- Mise en service sur place : 350 € HT une seule fois, offerte avec un engagement de 12 mois.
+
+## Contact
+- Téléphone : 07 69 93 16 51
+- Démonstration : 04 23 49 09 90 (assistant de Plomberie Martin, une plomberie fictive)
+- E-mail : contact@decrocho.fr
+- Fiche Google : https://maps.google.com/?cid=16784342424561364902
+
+## Pages
+- [Accueil](https://decrocho.fr/)
+- [Assistant téléphonique IA à Aix-en-Provence](https://decrocho.fr/assistant-telephonique-ia-aix-en-provence.html) : zone, déroulé, prix
+- [Fonctionnement](https://decrocho.fr/fonctionnement.html) : renvoi d’appel, questions, urgences, visites, fiche SMS
+- [Urgences par métier](https://decrocho.fr/metiers.html)
+- [Tarifs](https://decrocho.fr/tarifs.html) : formules et simulateur
+- [Questions fréquentes](https://decrocho.fr/questions.html)
+- [Être rappelé](https://decrocho.fr/contact.html)
+- [Confidentialité](https://decrocho.fr/confidentialite.html)
